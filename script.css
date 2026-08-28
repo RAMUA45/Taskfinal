@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #efa904;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Search */
+.search-box {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search-box label {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#search {
+    width: 300px;
+    padding: 10px;
+    margin-left: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Categories */
+.categories {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.category-btn,
+#lowToHigh,
+#highToLow {
+    padding: 10px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: rgb(7, 220, 63);
+    cursor: pointer;
+}
+
+.category-btn:hover,
+#lowToHigh:hover,
+#highToLow:hover {
+    background-color: #c40992;
+}
+
+/* Sort */
+.sort {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sort span {
+    font-weight: bold;
+}
+
+/* Total */
+#totalProducts {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Product Cards */
+.apicard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Card */
+.product-card {
+    background-color: rgb(191, 199, 199);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Image */
+.product-card img {
+    width: 180px;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+/* Title */
+.product-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Text */
+.product-card p {
+    color: #555;
+    margin: 8px 0;
+    line-height: 1.4;
+}
+
+/* Add to Cart */
+.product-card button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #222;
+    color: rgb(7, 201, 49);
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background-color: #444;
+}
